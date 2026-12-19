@@ -20,7 +20,8 @@ The proposed solution involves creating a custom, localized **Internal Developer
 - GitHub
 
 ## Architecture of IDP
-![[idp-architecture.png|700]]
+![[idp-architecture.png|900]]  
+![](/asset/image/idp/idp-architecture.png)
 ## Business value
 Instead of utilizing cloud-based developer VMs for our development environment, we can leverage full open-source tools and hypervisors to run everything locally, which can save the organization a significant amount of money.
 
